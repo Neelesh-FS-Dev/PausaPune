@@ -1,2 +1,0 @@
-[{"data":{"database":{"id":"687e98534b7f70ae17c14172","commerceOrder":null,"__typename":"database"},"site":{"commerce":{"id":"687e58049a40e9feda5d1d64","businessAddress":{"country":null,"__typename":"CommerceBusinessAddress"},"defaultCountry":null,"defaultCurrency":"USD","quickCheckoutEnabled":false,"__typename":"SiteCommerce"},"__typename":"site"}}}
-]
