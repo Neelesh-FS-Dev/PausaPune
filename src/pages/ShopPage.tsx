@@ -1,5 +1,3 @@
-// Generated from the legacy legacy export by scripts/convert.py. Edit the source HTML
-// in legacy/ and re-run, or take ownership of this file and delete this header.
 
 import ProductTabs from "@/components/product/ProductTabs";
 
@@ -50,7 +48,7 @@ export default function ShopPage() {
                 & goodies to your inbox.
               </p>
               <div stagger-scroll="word" className="w-form">
-                <form id="wf-form-Newsletter-form" name="wf-form-Newsletter-form" data-name="Newsletter form" method="get" className="newsletter-form">
+                <form onSubmit={(event) => { event.preventDefault(); alert("Sending is not connected yet."); }} id="wf-form-Newsletter-form" name="wf-form-Newsletter-form" data-name="Newsletter form" className="newsletter-form">
                   <input className="text-field-nl w-input" maxLength={256} name="email" data-name="Email" placeholder="Enter your email" type="email" id="email" required />
                   <input type="submit" className="nl-button w-button" value="Submit" />
                 </form>

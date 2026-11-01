@@ -1,3 +1,4 @@
+import PhotoTile from "@/components/gallery/PhotoTile";
 import { media } from "@/data/media";
 
 /** Every photo in the Pausa library, in a responsive grid. Shares the feed's styles. */
@@ -11,22 +12,9 @@ export default function PhotoGrid() {
             <h2 stagger-scroll="letter" className="display-2">Gallery</h2>
           </div>
           <div className="feed-grid">
-            {photos.map((photo) => {
-              const widths = photo.widths ?? {};
-              return (
-                <figure key={photo.id} className="feed-tile">
-                  <img
-                    loading="lazy"
-                    src={widths[720]}
-                    srcSet={Object.entries(widths).map(([w, url]) => `${url} ${w}w`).join(", ")}
-                    sizes="(max-width: 767px) 50vw, 25vw"
-                    alt={photo.alt}
-                    width={photo.width}
-                    height={photo.height}
-                  />
-                </figure>
-              );
-            })}
+            {photos.map((photo) => (
+              <PhotoTile key={photo.id} photo={photo} />
+            ))}
           </div>
         </div>
       </div>

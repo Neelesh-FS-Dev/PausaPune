@@ -1,5 +1,3 @@
-// Generated from the legacy legacy export by scripts/convert.py. Edit the source HTML
-// in legacy/ and re-run, or take ownership of this file and delete this header.
 export default function GsapGuidePage() {
   return (
     <>

@@ -1,5 +1,3 @@
-// Generated from the legacy legacy export by scripts/convert.py. Edit the source HTML
-// in legacy/ and re-run, or take ownership of this file and delete this header.
 export default function ContactPage() {
   return (
     <>
@@ -59,7 +57,7 @@ export default function ContactPage() {
             </div>
             <div className="form-container">
               <div className="form-block w-form">
-                <form id="wf-form-Contact-form" name="wf-form-Contact-form" data-name="Contact form" method="get" stagger-scroll="word" className="contact-form">
+                <form onSubmit={(event) => { event.preventDefault(); alert("Sending is not connected yet."); }} id="wf-form-Contact-form" name="wf-form-Contact-form" data-name="Contact form" stagger-scroll="word" className="contact-form">
                   <div className="paragraph bottom-margin">Full name</div>
                   <input className="text-field-contact w-input" maxLength={256} name="name" data-name="Name" placeholder="Your name" type="text" id="name" />
                   <div className="paragraph bottom-margin">Email</div>

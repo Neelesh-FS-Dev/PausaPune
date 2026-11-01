@@ -1,5 +1,5 @@
 /**
- * Replays the legacy legacy IX3 interaction payload with GSAP.
+ * Replays the legacy IX3 interaction payload with GSAP.
  *
  * The export drove its animations from data (27 interactions over 27 timelines)
  * interpreted by a 1.4 MB vendor runtime. The data is kept in `interactions.ts`;
@@ -90,7 +90,7 @@ function resolveTargets(ref: TargetRef, trigger: Element | null, scope: ParentNo
  * element's natural state, and `FromTo` uses both. The unused side is stored as
  * null, so the type -- not the data -- decides which side is authoritative.
  */
-function buildVars(action: TimelineAction): { from: gsap.TweenVars; to: gsap.TweenVars } {
+export function buildVars(action: TimelineAction): { from: gsap.TweenVars; to: gsap.TweenVars } {
   const from: gsap.TweenVars = {};
   const to: gsap.TweenVars = {};
   const tweenType = action.tt ?? TweenType.FromTo;

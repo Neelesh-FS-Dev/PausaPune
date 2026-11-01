@@ -1,6 +1,3 @@
-// Structure generated from the legacy product pages, then made data-driven: the six
-// exported pages were ~99.8% identical markup. The per-product copy lives in
-// src/data/products.ts and the related grid reuses <ProductCard/>.
 import { Link, useParams } from "react-router";
 
 import ProductCard from "@/components/product/ProductCard";
@@ -57,7 +54,6 @@ export default function ProductPage() {
                   </div>
                   <div stagger-page="word" className="buttons-product">
                     <input type="submit" aria-busy="false" aria-haspopup="dialog" className="w-commerce-commerceaddtocartbutton b1" value="Add to Cart" />
-                    <Link to="/checkout" aria-busy="false" aria-haspopup="false" className="w-commerce-commercebuynowbutton b1">Buy now</Link>
                   </div>
                 </form>
                 <div style={{ display: "none" }} className="w-commerce-commerceaddtocartoutofstock" tabIndex={0}>

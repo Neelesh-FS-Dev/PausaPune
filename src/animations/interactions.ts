@@ -1,4 +1,3 @@
-// Generated from the legacy legacy IX3 payload by scripts/extract_interactions.js.
 // 27 interactions / 27 timelines, replayed by src/animations/engine.ts on GSAP.
 
 import type { Interaction, Timeline } from "./types";

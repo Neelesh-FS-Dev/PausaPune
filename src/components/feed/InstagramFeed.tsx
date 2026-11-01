@@ -1,5 +1,6 @@
 import { useEffect, useRef } from "react";
 
+import PhotoTile from "@/components/gallery/PhotoTile";
 import { feedItems } from "@/data/media";
 import type { MediaItem } from "@/data/media";
 
@@ -30,22 +31,7 @@ export default function InstagramFeed() {
 }
 
 function FeedTile({ item }: { item: MediaItem }) {
-  if (item.kind === "photo") {
-    const widths = item.widths ?? {};
-    return (
-      <figure className="feed-tile">
-        <img
-          loading="lazy"
-          src={widths[720]}
-          srcSet={Object.entries(widths).map(([w, url]) => `${url} ${w}w`).join(", ")}
-          sizes="(max-width: 767px) 50vw, 25vw"
-          alt={item.alt}
-          width={item.width}
-          height={item.height}
-        />
-      </figure>
-    );
-  }
+  if (item.kind === "photo") return <PhotoTile photo={item} />;
   return <FeedVideo item={item} />;
 }
 

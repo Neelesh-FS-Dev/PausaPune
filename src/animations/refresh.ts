@@ -13,10 +13,7 @@ export function refreshOnAssetLoad(): () => void {
     img.addEventListener("error", refresh, { once: true });
   }
 
-  let fontsDone: Promise<unknown> | null = null;
-  if ("fonts" in document) {
-    fontsDone = document.fonts.ready.then(refresh);
-  }
+  if ("fonts" in document) void document.fonts.ready.then(refresh);
 
   const onLoad = () => refresh();
   window.addEventListener("load", onLoad, { once: true });
@@ -27,6 +24,5 @@ export function refreshOnAssetLoad(): () => void {
       img.removeEventListener("error", refresh);
     }
     window.removeEventListener("load", onLoad);
-    void fontsDone;
   };
 }
