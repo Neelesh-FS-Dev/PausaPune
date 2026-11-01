@@ -1,0 +1,57 @@
+/* Styles the export kept in inline <style> tags, which the converter does not emit. */
+
+/* The trail images stacked under the home hero: hidden until the pointer
+   reveals them, and taken out of layout/hit-testing. */
+[trail-image="list"] img {
+  opacity: 0;
+  position: absolute;
+  will-change: transform;
+  pointer-events: none;
+  max-width: none;
+}
+
+/* Anti-flash gate. Elements that start off-screen are hidden until the
+   animation engine has placed them at their "from" state; `SiteAnimations`
+   adds `data-animations-ready` to <html> once it has run. Without JavaScript
+   the rule never applies, so content stays visible.
+
+   The original export did the same with a `w-mod-ix3` class. */
+html.animations-pending:not([data-animations-ready]) :is(
+  [stagger-page],
+  [stagger-scroll="letter"],
+  [stagger-scroll="word"],
+  [stagger-scroll="line"],
+  [loading-overlay="true"],
+  [tag-slide]
+) {
+  visibility: hidden !important;
+}
+
+/* Commerce buttons the legacy runtime used to hide when no payment provider
+   was configured. There is no commerce backend here, so they stay hidden to
+   match the original rendering. */
+/* Dynamic-list templates the commerce runtime filled in or emptied. With no
+   backend they would otherwise render as a stray placeholder row. */
+.w-commerce-commercecheckoutordersummaryextraitemslistitem {
+  display: none !important;
+}
+
+.w-commerce-commercebuynowbutton,
+.w-commerce-commercecartquickcheckoutbutton,
+.w-commerce-commercecartapplepaybutton {
+  display: none !important;
+}
+
+/* Checkout list templates. The commerce runtime filled these from a cart that
+   does not exist here, so the exported page showed them empty. */
+.w-commerce-commercecheckoutshippingmethoditem.shipping-method,
+.w-commerce-commercecheckoutorderitem.order-item {
+  display: none !important;
+}
+
+/* The home hero wordmark is nine letters. At the heading size it wraps on
+   desktop and overlaps the nav, so cap it by viewport width and keep one line. */
+.brand-hero {
+  font-size: min(var(--font-sizes--display-1-size), 18vw);
+  white-space: nowrap;
+}

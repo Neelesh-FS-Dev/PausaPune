@@ -1,0 +1,11 @@
+/* The design's stylesheet, carried over from the export unchanged. */
+@import "./base.css";
+@import "./animations.css";
+@import "./feed.css";
+
+/* Global theme tokens. The stylesheet above defines the palette on :root; these
+   names give the app a stable vocabulary to use instead of raw hex values. */
+:root {
+  --page-max-width: 1440px;
+  --nav-height: 5rem;
+}
