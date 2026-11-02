@@ -13,7 +13,6 @@ export default function Navbar() {
               <Link to="/" className="nav-link w-nav-link">Home</Link>
               <Link to="/about" className="nav-link w-nav-link">About</Link>
               <Link to="/menu" className="nav-link w-nav-link">Menu</Link>
-              <Link to="/shop" className="nav-link w-nav-link">Shop</Link>
               <Link to="/contact" className="nav-link w-nav-link">Contact</Link>
             </nav>
             <div id="w-node-_98febe1b-824d-1562-da97-664fcff80504-cff804f3" className="nav-right">

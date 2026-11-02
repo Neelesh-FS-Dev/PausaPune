@@ -39,7 +39,7 @@ export default function MenuPage() {
                           <h3>Filter Coffee</h3>
                           <div className="paragraph">Clean and classic. Our rotating single-origin, brewed fresh.</div>
                         </div>
-                        <div className="p1">3.00$</div>
+                        <div className="p1">₹264</div>
                       </div>
                     </div>
                     <div role="listitem" className="w-dyn-item">
@@ -48,7 +48,7 @@ export default function MenuPage() {
                           <h3>Cold Brew</h3>
                           <div className="paragraph">Slow-steeped. Bold, smooth, and quietly energizing.</div>
                         </div>
-                        <div className="p1">4.99$</div>
+                        <div className="p1">₹439</div>
                       </div>
                     </div>
                     <div role="listitem" className="w-dyn-item">
@@ -57,7 +57,7 @@ export default function MenuPage() {
                           <h3>Iced Latte / Iced Americano</h3>
                           <div className="paragraph">Served chilled. Same energy, different feeling.</div>
                         </div>
-                        <div className="p1">4.75$</div>
+                        <div className="p1">₹418</div>
                       </div>
                     </div>
                     <div role="listitem" className="w-dyn-item">
@@ -66,7 +66,7 @@ export default function MenuPage() {
                           <h3>Cappuccino</h3>
                           <div className="paragraph">Lighter. Foamier. Still deeply espresso-forward.</div>
                         </div>
-                        <div className="p1">4.25$</div>
+                        <div className="p1">₹374</div>
                       </div>
                     </div>
                     <div role="listitem" className="w-dyn-item">
@@ -75,7 +75,7 @@ export default function MenuPage() {
                           <h3>Flat White</h3>
                           <div className="paragraph">Smooth and creamy. Silky milk meets double espresso.</div>
                         </div>
-                        <div className="p1">4.25$</div>
+                        <div className="p1">₹374</div>
                       </div>
                     </div>
                     <div role="listitem" className="w-dyn-item">
@@ -84,7 +84,7 @@ export default function MenuPage() {
                           <h3>Espresso</h3>
                           <div className="paragraph">Pure and focused. Served short and strong.</div>
                         </div>
-                        <div className="p1">3.50$</div>
+                        <div className="p1">₹308</div>
                       </div>
                     </div>
                     <div role="listitem" className="w-dyn-item">
@@ -93,7 +93,7 @@ export default function MenuPage() {
                           <h3>Seasonal Latte</h3>
                           <div className="paragraph">Flavoured with inspiration. Ask what’s brewing today.</div>
                         </div>
-                        <div className="p1">5.25$</div>
+                        <div className="p1">₹462</div>
                       </div>
                     </div>
                     <div role="listitem" className="w-dyn-item">
@@ -102,7 +102,7 @@ export default function MenuPage() {
                           <h3>Latte</h3>
                           <div className="paragraph">Gentle and generous. A longer sip for slower mornings.</div>
                         </div>
-                        <div className="p1">4.50$</div>
+                        <div className="p1">₹396</div>
                       </div>
                     </div>
                     <div role="listitem" className="w-dyn-item">
@@ -111,7 +111,7 @@ export default function MenuPage() {
                           <h3>Americano</h3>
                           <div className="paragraph">Balanced and bold. Espresso softened with hot water.</div>
                         </div>
-                        <div className="p1">3.75$</div>
+                        <div className="p1">₹330</div>
                       </div>
                     </div>
                   </div>
@@ -125,7 +125,7 @@ export default function MenuPage() {
                           <h3 className="p1">House-made whipped cream</h3>
                           <div className="paragraph w-dyn-bind-empty"></div>
                         </div>
-                        <div className="paragraph">1.25$</div>
+                        <div className="paragraph">₹110</div>
                       </div>
                     </div>
                     <div role="listitem" className="w-dyn-item">
@@ -134,7 +134,7 @@ export default function MenuPage() {
                           <h3 className="p1">+1 Espresso shot</h3>
                           <div className="paragraph w-dyn-bind-empty"></div>
                         </div>
-                        <div className="paragraph">1.00$</div>
+                        <div className="paragraph">₹88</div>
                       </div>
                     </div>
                     <div role="listitem" className="w-dyn-item">
@@ -143,7 +143,7 @@ export default function MenuPage() {
                           <h3 className="p1">House syrups</h3>
                           <div className="paragraph w-dyn-bind-empty"></div>
                         </div>
-                        <div className="paragraph">0.75$</div>
+                        <div className="paragraph">₹66</div>
                       </div>
                     </div>
                     <div role="listitem" className="w-dyn-item">
@@ -152,7 +152,7 @@ export default function MenuPage() {
                           <h3 className="p1">Oat / Almond / Soy milk</h3>
                           <div className="paragraph w-dyn-bind-empty"></div>
                         </div>
-                        <div className="paragraph">0.75$</div>
+                        <div className="paragraph">₹66</div>
                       </div>
                     </div>
                   </div>
@@ -187,7 +187,7 @@ export default function MenuPage() {
                           <h3>Morning Loaf</h3>
                           <div className="paragraph">Seasonal, moist, and made to pair with coffee.</div>
                         </div>
-                        <div className="p1">4.25$</div>
+                        <div className="p1">₹374</div>
                       </div>
                     </div>
                     <div role="listitem" className="w-dyn-item">
@@ -196,7 +196,7 @@ export default function MenuPage() {
                           <h3>Cookies</h3>
                           <div className="paragraph">Crisp edges, soft centers. Made with love, never rushed.</div>
                         </div>
-                        <div className="p1">3.00$</div>
+                        <div className="p1">₹264</div>
                       </div>
                     </div>
                     <div role="listitem" className="w-dyn-item">
@@ -205,7 +205,7 @@ export default function MenuPage() {
                           <h3>Pain au Chocolat</h3>
                           <div className="paragraph">Because sometimes, coffee needs company.</div>
                         </div>
-                        <div className="p1">4.50$</div>
+                        <div className="p1">₹396</div>
                       </div>
                     </div>
                     <div role="listitem" className="w-dyn-item">
@@ -214,7 +214,7 @@ export default function MenuPage() {
                           <h3>Croissant</h3>
                           <div className="paragraph">Buttery, crisp, made in-house every morning.</div>
                         </div>
-                        <div className="p1">3.75$</div>
+                        <div className="p1">₹330</div>
                       </div>
                     </div>
                     <div role="listitem" className="w-dyn-item">
@@ -223,7 +223,7 @@ export default function MenuPage() {
                           <h3>Cardamom Bun</h3>
                           <div className="paragraph">Our signature. Flaky layers, warm spice.</div>
                         </div>
-                        <div className="p1">4.25$</div>
+                        <div className="p1">₹374</div>
                       </div>
                     </div>
                   </div>
@@ -258,7 +258,7 @@ export default function MenuPage() {
                           <h3>Ricotta & Honey Toast</h3>
                           <div className="paragraph">A creamy, floral moment. Drizzled with golden calm.</div>
                         </div>
-                        <div className="p1">6.75$</div>
+                        <div className="p1">₹594</div>
                       </div>
                     </div>
                     <div role="listitem" className="w-dyn-item">
@@ -267,7 +267,7 @@ export default function MenuPage() {
                           <h3>Soft-Boiled Egg Plate</h3>
                           <div className="paragraph">Simple, nourishing, served with salt + butter toast.</div>
                         </div>
-                        <div className="p1">6.00$</div>
+                        <div className="p1">₹528</div>
                       </div>
                     </div>
                     <div role="listitem" className="w-dyn-item">
@@ -276,7 +276,7 @@ export default function MenuPage() {
                           <h3>Sourdough Toast</h3>
                           <div className="paragraph">Topped with seasonal spreads. Sweet or savoury.</div>
                         </div>
-                        <div className="p1">5.50$</div>
+                        <div className="p1">₹484</div>
                       </div>
                     </div>
                     <div role="listitem" className="w-dyn-item">
@@ -285,7 +285,7 @@ export default function MenuPage() {
                           <h3>Granola Bowl</h3>
                           <div className="paragraph">House-made granola with yogurt, fruit, and a touch of honey.</div>
                         </div>
-                        <div className="p1">6.50$</div>
+                        <div className="p1">₹572</div>
                       </div>
                     </div>
                   </div>

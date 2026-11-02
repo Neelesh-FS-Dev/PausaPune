@@ -15,14 +15,13 @@ export function refreshOnAssetLoad(): () => void {
 
   if ("fonts" in document) void document.fonts.ready.then(refresh);
 
-  const onLoad = () => refresh();
-  window.addEventListener("load", onLoad, { once: true });
+  window.addEventListener("load", refresh, { once: true });
 
   return () => {
     for (const img of images) {
       img.removeEventListener("load", refresh);
       img.removeEventListener("error", refresh);
     }
-    window.removeEventListener("load", onLoad);
+    window.removeEventListener("load", refresh);
   };
 }

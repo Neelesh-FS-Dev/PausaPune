@@ -40,4 +40,4 @@ coverage/
 .playwright-mcp/
 
 # unrelated media dump that is not part of the web app
-DATA/
+/DATA/

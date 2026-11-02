@@ -16,7 +16,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-f46b7596"
     ],
-    "deleted": false
   },
   {
     "id": "i-5363ad51",
@@ -48,7 +47,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-a2bbc985"
     ],
-    "deleted": false
   },
   {
     "id": "i-038623d5",
@@ -79,7 +77,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-2b9738d8"
     ],
-    "deleted": false
   },
   {
     "id": "i-2734b78a",
@@ -94,7 +91,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-de5a8241"
     ],
-    "deleted": false
   },
   {
     "id": "i-5298f727",
@@ -125,7 +121,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-8040be4f"
     ],
-    "deleted": false
   },
   {
     "id": "i-333a6880",
@@ -156,7 +151,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-97895253"
     ],
-    "deleted": false
   },
   {
     "id": "i-d7b2f86a",
@@ -198,7 +192,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-a2468310"
     ],
-    "deleted": false
   },
   {
     "id": "i-0e9b4a0a",
@@ -228,7 +221,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-dd08c97a"
     ],
-    "deleted": false
   },
   {
     "id": "i-827bd051",
@@ -259,7 +251,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-3291afbd"
     ],
-    "deleted": false
   },
   {
     "id": "i-48338d22",
@@ -290,7 +281,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-1fc25ebc"
     ],
-    "deleted": false
   },
   {
     "id": "i-29c40b05",
@@ -341,7 +331,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-864bdb0c"
     ],
-    "deleted": false
   },
   {
     "id": "i-e8345b4e",
@@ -372,7 +361,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-e1af48e5"
     ],
-    "deleted": false
   },
   {
     "id": "i-3cc5b239",
@@ -398,7 +386,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-7b5e7014"
     ],
-    "deleted": false
   },
   {
     "id": "i-779fcaa8",
@@ -440,7 +427,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-ea434950"
     ],
-    "deleted": false
   },
   {
     "id": "i-9f594ed7",
@@ -455,7 +441,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-61bb473f"
     ],
-    "deleted": false
   },
   {
     "id": "i-1ded85df",
@@ -484,7 +469,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-f628854f"
     ],
-    "deleted": false
   },
   {
     "id": "i-d69d10a8",
@@ -513,7 +497,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-e3aac25e"
     ],
-    "deleted": false
   },
   {
     "id": "i-c0367057",
@@ -542,7 +525,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-483f33ce"
     ],
-    "deleted": false
   },
   {
     "id": "i-da3b6da0",
@@ -557,7 +539,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-738a5d77"
     ],
-    "deleted": false
   },
   {
     "id": "i-29bca368",
@@ -586,7 +567,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-ca2ef70d"
     ],
-    "deleted": false
   },
   {
     "id": "i-4afb1540",
@@ -617,7 +597,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-e8b76c65"
     ],
-    "deleted": false
   },
   {
     "id": "i-5477315e",
@@ -648,7 +627,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-1e9ad1ed"
     ],
-    "deleted": false
   },
   {
     "id": "i-8da78cd7",
@@ -679,7 +657,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-3fc98fc9"
     ],
-    "deleted": false
   },
   {
     "id": "i-b9bed22e",
@@ -710,7 +687,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-e69d610f"
     ],
-    "deleted": false
   },
   {
     "id": "i-18d27197",
@@ -725,7 +701,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-fd20f3ad"
     ],
-    "deleted": false
   },
   {
     "id": "i-a4a8335c",
@@ -740,7 +715,6 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-4ba576d4"
     ],
-    "deleted": false
   },
   {
     "id": "i-47f1b98f",
@@ -771,14 +745,12 @@ export const interactions: Interaction[] = [
     "timelineIds": [
       "t-f611ff0c"
     ],
-    "deleted": false
   }
 ];
 
 export const timelines: Record<string, Timeline> = {
   "t-f46b7596": {
     "id": "t-f46b7596",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-ea43a368",
@@ -813,7 +785,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-a2bbc985": {
     "id": "t-a2bbc985",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-4df80611",
@@ -844,7 +815,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-2b9738d8": {
     "id": "t-2b9738d8",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-6fd9c706",
@@ -873,7 +843,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-de5a8241": {
     "id": "t-de5a8241",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-1053c12b",
@@ -914,7 +883,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-8040be4f": {
     "id": "t-8040be4f",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-f82d30f3",
@@ -1130,7 +1098,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-97895253": {
     "id": "t-97895253",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-680fa94a",
@@ -1186,7 +1153,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-a2468310": {
     "id": "t-a2468310",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-d197ef5d",
@@ -1219,7 +1185,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-dd08c97a": {
     "id": "t-dd08c97a",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-d36b0b84",
@@ -1275,7 +1240,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-3291afbd": {
     "id": "t-3291afbd",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-97d3afd7",
@@ -1355,7 +1319,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-1fc25ebc": {
     "id": "t-1fc25ebc",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-fa5c884e",
@@ -1387,7 +1350,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-864bdb0c": {
     "id": "t-864bdb0c",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-800e3f2b",
@@ -1416,7 +1378,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-e1af48e5": {
     "id": "t-e1af48e5",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-9548eb36",
@@ -1471,7 +1432,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-7b5e7014": {
     "id": "t-7b5e7014",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-a90f5266",
@@ -1497,7 +1457,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-ea434950": {
     "id": "t-ea434950",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-fc36a872",
@@ -1537,7 +1496,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-61bb473f": {
     "id": "t-61bb473f",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-dbf8a8af",
@@ -1573,7 +1531,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-f628854f": {
     "id": "t-f628854f",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-8b4b232a",
@@ -1610,7 +1567,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-e3aac25e": {
     "id": "t-e3aac25e",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-5ebc3db7",
@@ -1647,7 +1603,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-483f33ce": {
     "id": "t-483f33ce",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-bb109c3a",
@@ -1684,7 +1639,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-738a5d77": {
     "id": "t-738a5d77",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-4a9996cf",
@@ -1721,7 +1675,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-ca2ef70d": {
     "id": "t-ca2ef70d",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-ebdc3747",
@@ -1750,7 +1703,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-e8b76c65": {
     "id": "t-e8b76c65",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-5899b93a",
@@ -1886,7 +1838,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-1e9ad1ed": {
     "id": "t-1e9ad1ed",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-38148a6a",
@@ -1942,7 +1893,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-3fc98fc9": {
     "id": "t-3fc98fc9",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-095645f5",
@@ -1998,7 +1948,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-e69d610f": {
     "id": "t-e69d610f",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-a9d6655a",
@@ -2054,7 +2003,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-fd20f3ad": {
     "id": "t-fd20f3ad",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-76e4a253",
@@ -2116,7 +2064,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-4ba576d4": {
     "id": "t-4ba576d4",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-f308b54f",
@@ -2153,7 +2100,6 @@ export const timelines: Record<string, Timeline> = {
   },
   "t-f611ff0c": {
     "id": "t-f611ff0c",
-    "deleted": false,
     "actions": [
       {
         "id": "ta-dc54b7d1",

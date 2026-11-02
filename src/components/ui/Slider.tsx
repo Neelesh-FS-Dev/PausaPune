@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 
 import type { ReactNode } from "react";
 
@@ -27,7 +27,6 @@ export default function Slider({
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
   const count = slides.length;
-  const timer = useRef<number | undefined>(undefined);
 
   const go = useCallback(
     (next: number) => setIndex(((next % count) + count) % count),
@@ -39,8 +38,8 @@ export default function Slider({
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduced) return;
 
-    timer.current = window.setTimeout(() => go(index + 1), autoplayDelay);
-    return () => window.clearTimeout(timer.current);
+    const timer = window.setTimeout(() => go(index + 1), autoplayDelay);
+    return () => window.clearTimeout(timer);
   }, [index, paused, autoplayDelay, count, go]);
 
   return (

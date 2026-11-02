@@ -12,7 +12,7 @@ export default function Footer() {
                 <a href="tel:+1234567890" className="footer-link w-nav-brand">
                   <div stagger-scroll="letter">+1 123 456 789</div>
                 </a>
-                <a href="mailto:your@email.com" className="footer-link w-nav-brand">
+                <a href="mailto:info@pausapaus.com" className="footer-link w-nav-brand">
                   <div stagger-scroll="letter">info@pausapaus.com</div>
                 </a>
                 <a href="https://www.google.com/" target="_blank" className="footer-link w-nav-brand">
@@ -76,32 +76,11 @@ export default function Footer() {
                 <Link to="/menu" className="footer-link w-nav-brand">
                   <div stagger-scroll="letter">Menu</div>
                 </Link>
-                <Link to="/shop" className="footer-link w-nav-brand">
-                  <div stagger-scroll="letter">Shop</div>
-                </Link>
                 <Link to="/contact" className="footer-link w-nav-brand">
                   <div stagger-scroll="letter">Contact</div>
                 </Link>
                 <Link to="/legal" className="footer-link w-nav-brand">
                   <div stagger-scroll="letter">Legal page</div>
-                </Link>
-              </div>
-              <div className="footer-nav-block">
-                <div stagger-scroll="word" className="p1 footer-title">Resources</div>
-                <Link to="/resources/style-guide" className="footer-link w-nav-brand">
-                  <div stagger-scroll="letter">Style Guide</div>
-                </Link>
-                <Link to="/resources/changelog" className="footer-link w-nav-brand">
-                  <div stagger-scroll="letter">Changelog</div>
-                </Link>
-                <Link to="/resources/licenses" className="footer-link w-nav-brand">
-                  <div stagger-scroll="letter">Licenses</div>
-                </Link>
-                <Link to="/resources/instructions" className="footer-link w-nav-brand">
-                  <div stagger-scroll="letter">Instructions</div>
-                </Link>
-                <Link to="/resources/gsap-guide" className="footer-link w-nav-brand">
-                  <div stagger-scroll="letter">GSAP Guide</div>
                 </Link>
               </div>
               <div className="footer-nav-block">

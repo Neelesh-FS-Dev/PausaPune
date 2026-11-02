@@ -3,7 +3,7 @@
  * `interactions.ts` (0, 1, 2, 20 …) map straight onto GSAP ease names.
  * Copied verbatim from the legacy bundle's ease list.
  */
-export const EASINGS = [
+const EASINGS = [
   "none",
   "power1.in", "power1.out", "power1.inOut",
   "power2.in", "power2.out", "power2.inOut",

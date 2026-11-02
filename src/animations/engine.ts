@@ -49,7 +49,7 @@ function selectorFor(ref: TargetRef): string | null {
  * that repeated components (every `.product-container`, every `.color-overlay`)
  * animate their own contents rather than every instance on the page.
  */
-function resolveTargets(ref: TargetRef, trigger: Element | null, scope: ParentNode): Element[] {
+export function resolveTargets(ref: TargetRef, trigger: Element | null, scope: ParentNode): Element[] {
   if (ref[0] === "wf:trigger-only") return trigger ? [trigger] : [];
 
   if (ref[0] === "wf:attribute") {
@@ -331,7 +331,6 @@ export function mount(scope: ParentNode = document): Cleanup {
   const disposers: Cleanup[] = [];
   const context = gsap.context(() => {
     for (const interaction of interactions) {
-      if (interaction.deleted) continue;
       wireInteraction(interaction, scope, disposers);
     }
   });

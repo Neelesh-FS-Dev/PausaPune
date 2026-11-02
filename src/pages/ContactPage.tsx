@@ -8,7 +8,7 @@ export default function ContactPage() {
               <h1 stagger-page="letter" className="display-1">Contact</h1>
             </div>
             <div className="hero-info-container">
-              <a href="mailto:your@emial.com" className="nav-link w-nav-brand">
+              <a href="mailto:info@pausapaus.com" className="nav-link w-nav-brand">
                 <div stagger-page="word" className="paragraph center-mobile">
                   Write to us at:
                   <br />

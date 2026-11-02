@@ -40,7 +40,6 @@ export interface TimelineAction {
 
 export interface Timeline {
   id: string;
-  deleted?: boolean;
   actions?: TimelineAction[];
   settings?: { repeat?: number; yoyo?: boolean };
 }
@@ -72,5 +71,4 @@ export interface Interaction {
   id: string;
   triggers: Trigger[];
   timelineIds: string[];
-  deleted?: boolean;
 }
