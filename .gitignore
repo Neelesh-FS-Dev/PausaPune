@@ -41,3 +41,4 @@ coverage/
 
 # unrelated media dump that is not part of the web app
 /DATA/
+.vercel
