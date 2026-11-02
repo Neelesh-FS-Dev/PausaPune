@@ -1,9 +1,15 @@
+import { useState } from "react";
+
 import InstagramFeed from "@/components/feed/InstagramFeed";
 import Reviews from "@/components/reviews/Reviews";
 import { trailPhotos } from "@/data/media";
 import { Link } from "react-router";
 
 export default function HomePage() {
+  // The shimmer covers the photo area until the first hero photo has loaded or failed.
+  const [photoSettled, setPhotoSettled] = useState(false);
+  const settle = () => setPhotoSettled(true);
+
   return (
     <>
       <section className="section">
@@ -11,6 +17,7 @@ export default function HomePage() {
           <div className="content home-hero">
             <div className="gsap-code w-embed w-script"></div>
             <div trail-image-fade-out-duration="0.5" trail-image="component" trail-image-threshold="300" trail-image-reset-index="true" trail-image-main-duration="1" trail-image-fade-out-delay="0.5" className="trail-images-component">
+              <div className={`trail-skeleton${photoSettled ? " done" : ""}`} aria-hidden="true"></div>
               <div trail-image="list" className="trail-images">
                 {trailPhotos.map((photo) => (
                   <img
@@ -19,6 +26,8 @@ export default function HomePage() {
                     srcSet={Object.entries(photo.widths ?? {}).map(([w, url]) => `${url} ${w}w`).join(", ")}
                     sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px"
                     loading="lazy"
+                    onLoad={settle}
+                    onError={settle}
                     alt=""
                     className="trail-item image"
                   />
@@ -37,6 +46,7 @@ export default function HomePage() {
                   Samrudhi 6, Ram Indu Park Rd, Balewadi, Pune, Maharashtra 411045
                 </div>
               </a>
+              <div stagger-page="word" className="paragraph center-mobile bold-mobile">Open 3 PM – 11 PM</div>
             </div>
           </div>
         </div>

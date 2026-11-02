@@ -9,13 +9,10 @@ export default function Footer() {
             <div className="footer-info-container">
               <div className="footer-nav-block">
                 <div stagger-scroll="word" className="p1 footer-title">Informations</div>
-                <a href="tel:+1234567890" className="footer-link w-nav-brand">
-                  <div stagger-scroll="letter">+1 123 456 789</div>
-                </a>
                 <a href="mailto:info@pausapaus.com" className="footer-link w-nav-brand">
                   <div stagger-scroll="letter">info@pausapaus.com</div>
                 </a>
-                <a href="https://www.google.com/" target="_blank" className="footer-link w-nav-brand">
+                <a href="https://www.google.com/maps/search/?api=1&query=Samrudhi+6+Ram+Indu+Park+Rd+Balewadi+Pune" target="_blank" rel="noreferrer" className="footer-link w-nav-brand">
                   <div stagger-scroll="word">
                     Samrudhi 6, Ram Indu Park Rd, Balewadi, Pune, Maharashtra 411045
                   </div>

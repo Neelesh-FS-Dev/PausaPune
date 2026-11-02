@@ -18,9 +18,9 @@ export default function LegalPage() {
             <div className="flex-vertical-left center">
               <p stagger-scroll="line" className="p2">
                 At
-                <strong>[Your Company Name]</strong>
+                <strong>PAUSAPAUS</strong>
                 , your privacy is important to us. This Privacy Policy explains how we collect, use, and protect your personal information when you visit our website:
-                <strong>[yourdomain.com]</strong>
+                <strong>pausapaus.com</strong>
                 .
                 <br />
                 <br />
@@ -102,7 +102,7 @@ export default function LegalPage() {
                 <br />
                 <br />
                 To make a request, please contact us at
-                <strong>[your email address]</strong>
+                <strong>info@pausapaus.com</strong>
                 .
                 <br />
                 <br />
@@ -119,17 +119,13 @@ export default function LegalPage() {
                 <br />
                 ‍
                 <strong>
-                  [Your Company Name]
+                  PAUSAPAUS
                   <br />
-                  [Your Business Address]
+                  Samrudhi 6, Ram Indu Park Rd, Balewadi, Pune, Maharashtra 411045
                   <br />
                   Email:
                 </strong>
-                [your email]
-                <br />
-                ‍
-                <strong>Phone:</strong>
-                [optional]
+                info@pausapaus.com
                 <br />
               </p>
             </div>

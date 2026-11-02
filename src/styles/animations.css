@@ -10,6 +10,40 @@
   max-width: none;
 }
 
+/* Shimmer over the hero photo area until its first image loads. */
+.trail-skeleton {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: var(--padding-radius--borders-radius);
+  background: linear-gradient(
+    90deg,
+    var(--colors--soft-yellow-40-non-transparent) 25%,
+    var(--colors--soft-yellow) 50%,
+    var(--colors--soft-yellow-40-non-transparent) 75%
+  );
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 1.4s ease-in-out infinite;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+.trail-skeleton.done {
+  opacity: 0;
+}
+@keyframes skeleton-shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .trail-skeleton {
+    animation: none;
+  }
+}
+
 /* Anti-flash gate. Elements that start off-screen are hidden until the
    animation engine has placed them at their "from" state; `SiteAnimations`
    adds `data-animations-ready` to <html> once it has run. Without JavaScript
