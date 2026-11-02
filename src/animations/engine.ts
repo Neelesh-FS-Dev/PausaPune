@@ -143,6 +143,7 @@ function applySplit(
   elements: Element[],
   config: SplitTextConfig | undefined,
   disposers: Cleanup[],
+  splits: Map<Element, Element[]>,
 ): Element[] {
   if (!config) return elements;
   const typeKey = config.type;
@@ -154,14 +155,20 @@ function applySplit(
 
   const out: Element[] = [];
   for (const element of elements) {
-    const split = new SplitText(element, {
-      type: splitType,
-      mask: config.mask,
-      // Keeps screen readers on the original wording, not the split pieces.
-      aria: "hidden",
-    });
-    disposers.push(() => split.revert());
-    const pieces = (split[typeKey] ?? []) as Element[];
+    // Splitting an element again replaces its pieces, so earlier tweens would
+    // animate nodes that are no longer in the DOM. Reuse the first split.
+    let pieces = splits.get(element);
+    if (!pieces) {
+      const split = new SplitText(element, {
+        type: splitType,
+        mask: config.mask,
+        // Keeps screen readers on the original wording, not the split pieces.
+        aria: "hidden",
+      });
+      disposers.push(() => split.revert());
+      pieces = (split[typeKey] ?? []) as Element[];
+      splits.set(element, pieces);
+    }
     out.push(...pieces);
   }
   return out.length > 0 ? out : elements;
@@ -173,6 +180,8 @@ function buildTimeline(
   scope: ParentNode,
   disposers: Cleanup[],
 ): gsap.core.Timeline | null {
+  // Shared by every action in this timeline, so a target is split only once.
+  const splits = new Map<Element, Element[]>();
   const tl = gsap.timeline({
     paused: true,
     repeat: timeline.settings?.repeat ?? 0,
@@ -184,7 +193,7 @@ function buildTimeline(
     const targets = action.targets.flatMap((ref) => resolveTargets(ref, trigger, scope));
     if (targets.length === 0) continue;
 
-    const pieces = applySplit(targets, action.splitText, disposers);
+    const pieces = applySplit(targets, action.splitText, disposers, splits);
     if (pieces.length === 0) continue;
 
     const { from, to } = buildVars(action);
@@ -218,6 +227,9 @@ function buildTimeline(
     tl.kill();
     return null;
   }
+  // A paused timeline already at time 0 never renders its "from" states, so they
+  // only appear on the first scroll. Step to the end and back to apply them now.
+  tl.progress(1, true).progress(0, true);
   return tl;
 }
 

@@ -80,18 +80,6 @@ export default function Footer() {
                   <div stagger-scroll="letter">Legal page</div>
                 </Link>
               </div>
-              <div className="footer-nav-block">
-                <div stagger-scroll="word" className="p1 footer-title">Credits</div>
-                <a href="#" target="_blank" className="footer-link w-nav-brand">
-                  <div stagger-scroll="letter">Powered by PausaPune</div>
-                </a>
-                <a href="https://www.agencehelium.com/" target="_blank" className="footer-link w-nav-brand">
-                  <div stagger-scroll="letter">Made by Helium Agency</div>
-                </a>
-                <a href="#" className="footer-link w-nav-brand">
-                  <div stagger-scroll="letter">Buy this template</div>
-                </a>
-              </div>
             </div>
             <div className="footer-bottom">
               <div className="marquee-wrapper-footer">

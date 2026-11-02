@@ -15,13 +15,14 @@ export default function RootLayout() {
     <>
       <Navbar />
       <div className="page_wrapper">
-        <Suspense fallback={null}>
+        {/* The footer sits inside the boundary too, so it doesn't show alone before the page arrives. */}
+        <Suspense fallback={<div className="page-skeleton" aria-hidden="true" />}>
           <Outlet />
           {/* Inside the boundary on purpose: it must not mount until the route's
               markup exists, because the animations are wired against the DOM. */}
           <SiteAnimations />
+          <Footer />
         </Suspense>
-        <Footer />
       </div>
       <ScrollRestoration />
     </>

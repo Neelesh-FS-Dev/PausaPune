@@ -5375,6 +5375,10 @@ blockquote {
     padding: 0 1rem 2rem;
     align-items: stretch;
   }
+  /* Mobile-only hours photo: the desktop one stays on wider screens. */
+  .image {
+    background-image: url(/media/photos/2026-10-27-064344-1-1080.webp);
+  }
   .drawer-scrim {
     position: fixed;
     top: 0;
@@ -5385,6 +5389,61 @@ blockquote {
     background-color: #0002;
     -webkit-backdrop-filter: blur(6px);
     backdrop-filter: blur(6px);
+  }
+  /* Drawer enters from the right, the scrim fades in, and links stagger in. */
+  @keyframes drawer-slide-in {
+    from {
+      transform: translateX(100%);
+    }
+    to {
+      transform: none;
+    }
+  }
+  @keyframes scrim-fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes drawer-link-in {
+    from {
+      opacity: 0;
+      transform: translateX(1.6rem);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  .nav-menu.open {
+    animation: drawer-slide-in 0.35s ease-out;
+  }
+  .drawer-scrim {
+    animation: scrim-fade-in 0.35s ease-out;
+  }
+  .nav-menu.open .drawer-link {
+    animation: drawer-link-in 0.4s ease-out both;
+  }
+  .nav-menu.open .drawer-link:nth-of-type(1) {
+    animation-delay: 0.1s;
+  }
+  .nav-menu.open .drawer-link:nth-of-type(2) {
+    animation-delay: 0.15s;
+  }
+  .nav-menu.open .drawer-link:nth-of-type(3) {
+    animation-delay: 0.2s;
+  }
+  .nav-menu.open .drawer-link:nth-of-type(4) {
+    animation-delay: 0.25s;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .nav-menu.open,
+    .drawer-scrim,
+    .nav-menu.open .drawer-link {
+      animation: none;
+    }
   }
   .nav-menu.open .drawer-header {
     display: block;

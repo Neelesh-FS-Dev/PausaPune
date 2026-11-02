@@ -19,7 +19,7 @@ export default function AboutPage() {
             </div>
             <div className="hero-info-container">
               <div className="hero-text-container">
-                <div stagger-page="word" className="paragraph center-mobile">Whether you’re here for a quiet morning or a vibrant catch-up, we’ve saved you a seat.</div>
+                <div stagger-page="word" className="paragraph center-mobile">Your next coffee date deserves this vibe. See you at Pausa.</div>
               </div>
               <a href="https://www.google.com/" target="_blank" className="nav-link right w-nav-brand">
                 <div stagger-page="word" className="paragraph center-mobile bold-mobile">
@@ -35,10 +35,10 @@ export default function AboutPage() {
           <div className="content">
             <div className="about-tiles-slider">
               <div className="text-scroll-about first">
-                <h2 className="display-2 soft-yellow center">Nothing rushed. Everything crafted.</h2>
+                <h2 className="display-2 soft-yellow center">Romanticise your everyday plans.</h2>
               </div>
               <div className="text-scroll-about second">
-                <h2 className="display-2 soft-yellow center">A space for slow sips and still moments.</h2>
+                <h2 className="display-2 soft-yellow center">Start with a coffee. Find a cosy corner.</h2>
               </div>
             </div>
             <div className="image-about-slider">
@@ -68,7 +68,7 @@ export default function AboutPage() {
             </div>
             <div className="flex-vertical-left center">
               <p stagger-scroll="line" className="p2">
-                At Pausapaus, coffee is more than a drink — it’s a daily ritual, a moment of warmth, and a reason to slow down. Born from a love of design and café culture, we set out to create a space that feels both comforting and inspiring. Everything we serve is made with care: carefully sourced beans, in-house baked goods, and a menu that changes with the seasons. Whether you’re here for a quiet morning or a vibrant catch-up, we’ve saved you a seat.
+                At Pausa Café, we’re celebrating the little rituals that make everyday life feel special. Think cosy European corners, comforting flavours and slow moments that make you forget the rush outside. Behind every great cup is a little precision, a little passion and a whole lot of love for coffee. Come for specialty coffee, fresh croissants and Neapolitan pizza, and stay for as long as you like.
               </p>
             </div>
           </div>

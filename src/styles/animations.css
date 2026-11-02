@@ -44,6 +44,26 @@
   }
 }
 
+/* Shown while a page's lazy chunk downloads, in place of the page. */
+.page-skeleton {
+  min-height: 80vh;
+  margin: var(--padding-radius--box-padding);
+  border-radius: var(--padding-radius--borders-radius);
+  background: linear-gradient(
+    90deg,
+    var(--colors--soft-yellow-40-non-transparent) 25%,
+    var(--colors--soft-yellow) 50%,
+    var(--colors--soft-yellow-40-non-transparent) 75%
+  );
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 1.4s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-skeleton {
+    animation: none;
+  }
+}
+
 /* Anti-flash gate. Elements that start off-screen are hidden until the
    animation engine has placed them at their "from" state; `SiteAnimations`
    adds `data-animations-ready` to <html> once it has run. Without JavaScript
